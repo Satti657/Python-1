@@ -1,0 +1,72 @@
+# Task 1
+
+a=int(input("Enter a number: "))
+if(a%2==0):
+    print("Even number")
+else:
+    print("Odd number")
+
+# Task 2
+
+age=int(input("Enter your age: "))
+if(age>=18):
+    print("You can Vote")
+else:
+    print("You can not vote")
+    
+    
+# task 3
+
+n=int(input("Enter first number: "))
+if(n>0):
+    print("Number is positive")
+elif(n<0):
+    print("Number is negative")
+else:
+    print("Number is zero")
+
+
+
+# task 4    
+c=int(input("Enter first number: "))
+d=int(input("Enter second number: "))
+if(c>d):
+        print("First number is greater",c)
+elif(d>c):
+        print("Second Number is greater",d)
+else:
+        print("Both are equal")
+
+
+
+#Task 5
+
+marks=int(input("Enter a number between 1 to 100: "))
+if(marks>=80):
+    print("Grade A")
+elif(marks>=60 and marks<80):
+    print("Grade B")
+elif(marks>=40 and marks<60):
+    print("Grade C")   
+elif(marks>=33 and marks<40):
+    print("Grade D ")      
+else:
+    print("Fail")
+
+
+# Task 6
+
+password=1234
+for i in range(3):
+    p=int(input("Enter password: "))
+    if(p==password):
+        print("Access Granted!")
+        break
+    
+    else:
+        if i == 2:
+            print("You have entered wrong attempts that's why your account has temporary blocked!")
+        else:
+            print("Try Again!")
+            print("Hints: only use 4 digits")
+        
